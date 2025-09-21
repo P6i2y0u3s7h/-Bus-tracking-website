@@ -1,43 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Transit Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">
+      <span>Smart</span> <span>Transit</span> Tracker
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Feature</a>
+        <a href="#">Live Tracking</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+      <span class="profile-icon"></span>
+    </nav>
+  </header>
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Welcome to Smart Transit Tracker<br>
+      <span>Your City, Your Bus, On Time</span></h1>
+      <p>Designed for tier-2 and tier-3 cities, Smart Transit Tracker helps you find buses in real-time, check arrival times, and travel with confidence. A step toward smarter, greener, and more reliable public transport.</p>
+      <div class="trust">
+        <div class="avatars">
+          <img src="https://i.pravatar.cc/35?img=1" alt="user">
+          <img src="https://i.pravatar.cc/35?img=2" alt="user">
+          <img src="https://i.pravatar.cc/35?img=3" alt="user">
+          <img src="https://i.pravatar.cc/35?img=4" alt="user">
+        </div>
+        <div class="trust-info">
+          ⭐ Trustpilot ★★★★★ 4.5 / 5
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3" alt="bus">
+    </div>
+  </section>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+  <!-- Search Section -->
+  <section class="search-box">
+    <input type="text" placeholder="From">
+    <input type="text" placeholder="To">
+    <input type="date" placeholder="Date of Journey">
+    <select>
+      <option>Booking for Women</option>
+      <option>General Booking</option>
+    </select>
+    <button>Search Buses</button>
+  </section>
+<!-- Images Section -->
+<section class="image-gallery">
+  <h2>Explore Our Smart Transit Moments</h2>
+</section>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+<section class="features-section">
+  <div class="feature-card">
+ <img src="/images/1.png" alt="Smart Transit Locator" />
+
+      <h3>Smart Transit Locator</h3>
+      <p>Find, track, and ride your bus in real time.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="feature-card">
+      <img src="/images/3.png" alt="Live Tracking">
+      <h3>Live Tracking</h3>
+      <p>Track your bus in real-time with accurate location updates, arrival times, and occupancy status.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="feature-card">
+      <img src="/images/2.png" alt="Smart, simple, and secure">
+      <h3>Smart, simple, and secure</h3>
+      <p>Transit tracking made easy.</p>
+    </div>
+ 
+  </div>
+</section>
+<section class="image-gallery">
+  <h2>Explore Our Smart Transit Moments</h2>
+  <div class="gallery-grid">
+
+    <img src="/images/4.png" alt="City Bus 4">
+  </div>
+</section>
+<!-- Live Location & How-to Section -->
+<section class="live-location">
+  <h2>SEE YOUR BUS LIVE LOCATION</h2>
+
+  <div class="booking-steps">
+    <h3>How to Book Your Ticket?</h3>
+
+    <ul>
+      <li>Open the App/Web – Log in or continue as a guest.</li>
+      <li>Search Your Route – Enter your source and destination.</li>
+      <li>Select Bus & Time – Choose from available buses with live tracking.</li>
+      <li>Choose Seat/Type – Pick your preferred seat or travel class.</li>
+      <li>Confirm Details – Review journey details, fare, and timings.</li>
+      <li>Make Payment – Pay securely via UPI, card, wallet, or net banking.</li>
+      <li>Get e-Ticket – Receive your ticket instantly via SMS/email and in-app.</li>
+      <li>Board Easily – Show your QR/e-ticket to the conductor while boarding.</li>
+    </ul>
+  </div>
+</section>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector(".nav-links").classList.toggle("active");
+    }
+  </script>
+</body>
 </html>
+
